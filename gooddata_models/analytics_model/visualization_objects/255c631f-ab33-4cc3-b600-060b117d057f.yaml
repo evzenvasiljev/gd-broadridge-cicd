@@ -1,0 +1,33 @@
+content:
+  buckets:
+    - items:
+        - measure:
+            definition:
+              measureDefinition:
+                aggregation: count
+                filters: []
+                item:
+                  identifier:
+                    id: order_id
+                    type: attribute
+            format: '#,##0'
+            localIdentifier: 58a77099751d4d77b84a7fc191684d15
+            title: Count of Order id
+      localIdentifier: measures
+    - items:
+        - attribute:
+            displayForm:
+              identifier:
+                id: order_status
+                type: label
+            localIdentifier: c747482372724d5eba45f8303b3ee27f
+      localIdentifier: view
+  filters: []
+  properties:
+    controls: {}
+  sorts: []
+  version: '2'
+  visualizationUrl: local:column
+description: ''
+id: 255c631f-ab33-4cc3-b600-060b117d057f
+title: Order Status Count

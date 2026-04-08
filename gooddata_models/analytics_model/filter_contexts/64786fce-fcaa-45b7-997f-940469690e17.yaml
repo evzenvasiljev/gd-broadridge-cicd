@@ -1,0 +1,12 @@
+content:
+  filters:
+    - dateFilter:
+        from: 0
+        granularity: GDC.time.month
+        localIdentifier: 0_dateFilter
+        to: 0
+        type: relative
+  version: '2'
+description: ''
+id: 64786fce-fcaa-45b7-997f-940469690e17
+title: filterContext

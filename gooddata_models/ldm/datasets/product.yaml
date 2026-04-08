@@ -1,0 +1,90 @@
+aggregatedFacts: []
+attributes:
+  - description: Product brand
+    id: product_brand
+    labels: []
+    sourceColumn: product_brand
+    sourceColumnDataType: STRING
+    tags:
+      - Product
+    title: Product brand
+  - description: Product category
+    id: product_category
+    labels: []
+    sourceColumn: product_category
+    sourceColumnDataType: STRING
+    tags:
+      - Product
+    title: Product category
+  - description: Product id
+    id: product_id
+    labels:
+      - description: Product id image web
+        id: product_id_image_web
+        sourceColumn: ls__product_id__product_id_image_web
+        sourceColumnDataType: STRING
+        tags:
+          - Product
+        title: Product id image web
+      - description: Product name
+        id: product_name
+        sourceColumn: ls__product_id__product_name
+        sourceColumnDataType: STRING
+        tags:
+          - Product
+        title: Product name
+    sourceColumn: product_id
+    sourceColumnDataType: STRING
+    tags:
+      - Product
+    title: Product id
+  - description: Product image
+    id: product_image
+    labels:
+      - description: Product image web
+        id: product_image_web
+        sourceColumn: ls__product_image__product_image_web
+        sourceColumnDataType: STRING
+        tags:
+          - Product
+        title: Product image web
+    sourceColumn: product_image
+    sourceColumnDataType: STRING
+    tags:
+      - Product
+    title: Product image
+  - description: Product rating
+    id: product_rating
+    labels: []
+    sourceColumn: product_rating
+    sourceColumnDataType: STRING
+    tags:
+      - Product
+    title: Product rating
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: product
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - product
+  type: dataSource
+description: Product
+facts:
+  - description: Rating
+    id: rating
+    sourceColumn: rating
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Product
+    title: Rating
+grain:
+  - id: product_id
+    type: attribute
+id: product
+references: []
+tags:
+  - Product
+title: Product
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: wdf__product_category

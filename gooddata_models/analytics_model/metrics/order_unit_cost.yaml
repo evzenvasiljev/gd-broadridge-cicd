@@ -1,0 +1,6 @@
+content:
+  format: '#,##0.00'
+  maql: select sum({fact/order_unit_cost})
+description: ''
+id: order_unit_cost
+title: Order Unit Cost

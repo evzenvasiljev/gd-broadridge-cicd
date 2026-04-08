@@ -1,0 +1,107 @@
+content:
+  filterContextRef:
+    identifier:
+      id: 05d18262-a804-45c0-868d-b43518e1e8c6
+      type: filterContext
+  layout:
+    sections:
+      - header: {}
+        items:
+          - size:
+              xl:
+                gridHeight: 17
+                gridWidth: 4
+            type: IDashboardLayoutItem
+            widget:
+              description: ''
+              drills: []
+              ignoreDashboardFilters: []
+              insight:
+                identifier:
+                  id: e420bad5-c76a-462b-b8f5-4c3a7e8affec
+                  type: visualizationObject
+              localIdentifier: 8bcb2c9b-5fdc-4c44-9134-c2d3e077943a
+              properties: {}
+              title: Rating by brand
+              type: insight
+          - size:
+              xl:
+                gridHeight: 17
+                gridWidth: 5
+            type: IDashboardLayoutItem
+            widget:
+              dateDataSet:
+                identifier:
+                  id: customer_created_date
+                  type: dataset
+              description: ''
+              drills: []
+              ignoreDashboardFilters: []
+              insight:
+                identifier:
+                  id: a2c8ab96-078b-40a8-88fa-7d7b09c7d1f8
+                  type: visualizationObject
+              localIdentifier: 6399223b-ce74-49fb-ad8a-f7049c2635c9
+              title: Quantity by city
+              type: insight
+        type: IDashboardLayoutSection
+    type: IDashboardLayout
+  tabs:
+    - filterContextRef:
+        identifier:
+          id: 05d18262-a804-45c0-868d-b43518e1e8c6
+          type: filterContext
+      layout:
+        sections:
+          - header: {}
+            items:
+              - size:
+                  xl:
+                    gridHeight: 17
+                    gridWidth: 4
+                type: IDashboardLayoutItem
+                widget:
+                  description: ''
+                  drills: []
+                  ignoreDashboardFilters: []
+                  insight:
+                    identifier:
+                      id: e420bad5-c76a-462b-b8f5-4c3a7e8affec
+                      type: visualizationObject
+                  localIdentifier: 8bcb2c9b-5fdc-4c44-9134-c2d3e077943a
+                  properties: {}
+                  title: Rating by brand
+                  type: insight
+              - size:
+                  xl:
+                    gridHeight: 17
+                    gridWidth: 5
+                type: IDashboardLayoutItem
+                widget:
+                  dateDataSet:
+                    identifier:
+                      id: customer_created_date
+                      type: dataset
+                  description: ''
+                  drills: []
+                  ignoreDashboardFilters: []
+                  insight:
+                    identifier:
+                      id: a2c8ab96-078b-40a8-88fa-7d7b09c7d1f8
+                      type: visualizationObject
+                  localIdentifier: 8ddf9de6-9135-4a31-9097-bbec72dee892
+                  title: Quantity by city
+                  type: insight
+            type: IDashboardLayoutSection
+        type: IDashboardLayout
+      localIdentifier: defaultTabId
+      title: ''
+  version: '2'
+description: ''
+id: 247072aa-8376-4fda-9eab-dc469b813576
+permissions:
+  - assignee:
+      id: developers.group
+      type: userGroup
+    name: VIEW
+title: Dashboard_A
