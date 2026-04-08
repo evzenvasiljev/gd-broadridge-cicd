@@ -1,0 +1,37 @@
+content:
+  buckets:
+    - items:
+        - measure:
+            definition:
+              measureDefinition:
+                aggregation: sum
+                filters: []
+                item:
+                  identifier:
+                    id: return_unit_quantity
+                    type: fact
+            format: '#,##0.00'
+            localIdentifier: 423eb51b75db49af8d2f58040449e9ab
+            title: Sum of Return unit quantity
+      localIdentifier: measures
+    - items:
+        - attribute:
+            displayForm:
+              identifier:
+                id: customer_city
+                type: label
+            localIdentifier: fd566616734b4014a95b8cfca4a7d52b
+      localIdentifier: view
+  filters:
+    - rankingFilter:
+        measure:
+          localIdentifier: 423eb51b75db49af8d2f58040449e9ab
+        operator: TOP
+        value: 10
+  properties: {}
+  sorts: []
+  version: '2'
+  visualizationUrl: local:column
+description: ''
+id: a2c8ab96-078b-40a8-88fa-7d7b09c7d1f8
+title: Quantity by city

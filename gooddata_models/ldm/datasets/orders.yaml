@@ -1,0 +1,38 @@
+aggregatedFacts: []
+attributes:
+  - description: Order id
+    id: order_id
+    labels: []
+    sourceColumn: order_id
+    sourceColumnDataType: STRING
+    tags:
+      - Orders
+    title: Order id
+  - description: Order status
+    id: order_status
+    labels: []
+    sourceColumn: order_status
+    sourceColumnDataType: STRING
+    tags:
+      - Orders
+    title: Order status
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: orders
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - orders
+  type: dataSource
+description: Orders
+facts: []
+grain:
+  - id: order_id
+    type: attribute
+id: orders
+references: []
+tags:
+  - Orders
+title: Orders
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: wdf__client_id

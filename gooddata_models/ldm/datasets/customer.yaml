@@ -1,0 +1,97 @@
+aggregatedFacts: []
+attributes:
+  - description: Customer city
+    id: customer_city
+    labels:
+      - description: City pushpin latitude
+        id: geo__customer_city__city_pushpin_latitude
+        sourceColumn: geo__customer_city__city_pushpin_latitude
+        sourceColumnDataType: STRING
+        tags:
+          - Customer
+        title: City pushpin latitude
+      - description: City pushpin longitude
+        id: geo__customer_city__city_pushpin_longitude
+        sourceColumn: geo__customer_city__city_pushpin_longitude
+        sourceColumnDataType: STRING
+        tags:
+          - Customer
+        title: City pushpin longitude
+    sourceColumn: customer_city
+    sourceColumnDataType: STRING
+    tags:
+      - Customer
+    title: Customer city
+  - description: Customer country
+    id: customer_country
+    labels: []
+    sourceColumn: customer_country
+    sourceColumnDataType: STRING
+    tags:
+      - Customer
+    title: Customer country
+  - description: Customer email
+    id: customer_email
+    labels: []
+    sourceColumn: customer_email
+    sourceColumnDataType: STRING
+    tags:
+      - Customer
+    title: Customer email
+  - description: Customer id
+    id: customer_id
+    labels:
+      - description: Customer name
+        id: customer_name
+        sourceColumn: ls__customer_id__customer_name
+        sourceColumnDataType: STRING
+        tags:
+          - Customer
+        title: Customer name
+    sourceColumn: customer_id
+    sourceColumnDataType: STRING
+    tags:
+      - Customer
+    title: Customer id
+  - description: Customer state
+    id: customer_state
+    labels: []
+    sourceColumn: customer_state
+    sourceColumnDataType: STRING
+    tags:
+      - Customer
+    title: Customer state
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: customer
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - customer
+  type: dataSource
+description: Customer
+facts: []
+grain:
+  - id: customer_id
+    type: attribute
+id: customer
+references:
+  - identifier:
+      id: customer_created_date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: customer_created_date
+        dataType: DATE
+        target:
+          id: customer_created_date
+          type: date
+tags:
+  - Customer
+title: Customer
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: customer_country_code
+  - dataType: STRING
+    name: customer_region_code
+  - dataType: STRING
+    name: wdf__client_id

@@ -1,0 +1,107 @@
+aggregatedFacts: []
+attributes:
+  - description: Return id
+    id: return_id
+    labels: []
+    sourceColumn: return_id
+    sourceColumnDataType: STRING
+    tags:
+      - Returns
+    title: Return id
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: returns
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - returns
+  type: dataSource
+description: Returns
+facts:
+  - description: Return unit cost
+    id: return_unit_cost
+    sourceColumn: return_unit_cost
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Returns
+    title: Return unit cost
+  - description: Return unit paid amount
+    id: return_unit_paid_amount
+    sourceColumn: return_unit_paid_amount
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Returns
+    title: Return unit paid amount
+  - description: Return unit quantity
+    id: return_unit_quantity
+    sourceColumn: return_unit_quantity
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Returns
+    title: Return unit quantity
+grain:
+  - id: return_id
+    type: attribute
+id: returns
+references:
+  - identifier:
+      id: customer
+      type: dataset
+    multivalue: false
+    sources:
+      - column: customer__customer_id
+        dataType: STRING
+        target:
+          id: customer_id
+          type: attribute
+  - identifier:
+      id: date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: date
+        dataType: TIMESTAMP
+        target:
+          id: date
+          type: date
+  - identifier:
+      id: orders
+      type: dataset
+    multivalue: false
+    sources:
+      - column: order__order_id
+        dataType: STRING
+        target:
+          id: order_id
+          type: attribute
+  - identifier:
+      id: product
+      type: dataset
+    multivalue: false
+    sources:
+      - column: product__product_id
+        dataType: STRING
+        target:
+          id: product_id
+          type: attribute
+  - identifier:
+      id: return_date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: return_date
+        dataType: TIMESTAMP
+        target:
+          id: return_date
+          type: date
+tags:
+  - Returns
+title: Returns
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: wdf__client_id
+workspaceDataFilterReferences:
+  - filterColumn: return_id
+    filterColumnDataType: STRING
+    filterId:
+      id: wdf_1
+      type: workspaceDataFilter

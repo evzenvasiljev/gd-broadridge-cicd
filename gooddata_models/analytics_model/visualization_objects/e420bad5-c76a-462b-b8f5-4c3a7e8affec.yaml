@@ -1,0 +1,32 @@
+content:
+  buckets:
+    - items:
+        - measure:
+            definition:
+              measureDefinition:
+                aggregation: sum
+                filters: []
+                item:
+                  identifier:
+                    id: rating
+                    type: fact
+            format: '#,##0.00'
+            localIdentifier: d3dd3ddad3244a1abc963b8ef805c214
+            title: Sum of Rating
+      localIdentifier: measures
+    - items:
+        - attribute:
+            displayForm:
+              identifier:
+                id: product_brand
+                type: label
+            localIdentifier: 0edbcf62b9e74f4ab01f28984f547642
+      localIdentifier: trend
+  filters: []
+  properties: {}
+  sorts: []
+  version: '2'
+  visualizationUrl: local:line
+description: ''
+id: e420bad5-c76a-462b-b8f5-4c3a7e8affec
+title: Rating by brand

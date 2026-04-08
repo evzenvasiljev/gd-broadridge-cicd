@@ -1,0 +1,116 @@
+aggregatedFacts: []
+attributes:
+  - description: Customer age
+    id: customer_age
+    labels: []
+    sourceColumn: customer_age
+    sourceColumnDataType: STRING
+    tags:
+      - Order lines
+    title: Customer age
+  - description: Order line id
+    id: order_line_id
+    labels: []
+    sourceColumn: order_line_id
+    sourceColumnDataType: STRING
+    tags:
+      - Order lines
+    title: Order line id
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: order_lines
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - order_lines
+  type: dataSource
+description: Order lines
+facts:
+  - description: Order unit cost
+    id: order_unit_cost
+    sourceColumn: order_unit_cost
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Order lines
+    title: Order unit cost
+  - description: Order unit discount
+    id: order_unit_discount
+    sourceColumn: order_unit_discount
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Order lines
+    title: Order unit discount
+  - description: Order unit price
+    id: order_unit_price
+    sourceColumn: order_unit_price
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Order lines
+    title: Order unit price
+  - description: Order unit quantity
+    id: order_unit_quantity
+    sourceColumn: order_unit_quantity
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Order lines
+    title: Order unit quantity
+grain:
+  - id: order_line_id
+    type: attribute
+id: order_lines
+references:
+  - identifier:
+      id: customer
+      type: dataset
+    multivalue: false
+    sources:
+      - column: customer__customer_id
+        dataType: STRING
+        target:
+          id: customer_id
+          type: attribute
+  - identifier:
+      id: date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: date
+        dataType: TIMESTAMP
+        target:
+          id: date
+          type: date
+  - identifier:
+      id: order_date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: order_date
+        dataType: TIMESTAMP
+        target:
+          id: order_date
+          type: date
+  - identifier:
+      id: orders
+      type: dataset
+    multivalue: false
+    sources:
+      - column: order__order_id
+        dataType: STRING
+        target:
+          id: order_id
+          type: attribute
+  - identifier:
+      id: product
+      type: dataset
+    multivalue: false
+    sources:
+      - column: product__product_id
+        dataType: STRING
+        target:
+          id: product_id
+          type: attribute
+tags:
+  - Order lines
+title: Order lines
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: wdf__client_id

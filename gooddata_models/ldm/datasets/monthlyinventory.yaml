@@ -1,0 +1,74 @@
+aggregatedFacts: []
+attributes:
+  - description: Monthly inventory id
+    id: monthly_inventory_id
+    labels: []
+    sourceColumn: monthly_inventory_id
+    sourceColumnDataType: STRING
+    tags:
+      - Monthlyinventory
+    title: Monthly inventory id
+dataSourceTableId:
+  dataSourceId: eee0b639-db9c-4f69-822e-76315835d572
+  id: monthlyinventory
+  path:
+    - ECOMMERCE_DEMO_SCHEMA
+    - monthlyinventory
+  type: dataSource
+description: Monthlyinventory
+facts:
+  - description: Monthly quantity bom
+    id: monthly_quantity_bom
+    sourceColumn: monthly_quantity_bom
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Monthlyinventory
+    title: Monthly quantity bom
+  - description: Monthly quantity eom
+    id: monthly_quantity_eom
+    sourceColumn: monthly_quantity_eom
+    sourceColumnDataType: NUMERIC
+    tags:
+      - Monthlyinventory
+    title: Monthly quantity eom
+grain:
+  - id: monthly_inventory_id
+    type: attribute
+id: monthlyinventory
+references:
+  - identifier:
+      id: date
+      type: dataset
+    multivalue: false
+    sources:
+      - column: date
+        dataType: TIMESTAMP
+        target:
+          id: date
+          type: date
+  - identifier:
+      id: inventory_month
+      type: dataset
+    multivalue: false
+    sources:
+      - column: inventory_month
+        dataType: DATE
+        target:
+          id: inventory_month
+          type: date
+  - identifier:
+      id: product
+      type: dataset
+    multivalue: false
+    sources:
+      - column: product__product_id
+        dataType: STRING
+        target:
+          id: product_id
+          type: attribute
+tags:
+  - Monthlyinventory
+title: Monthlyinventory
+workspaceDataFilterColumns:
+  - dataType: STRING
+    name: wdf__client_id
